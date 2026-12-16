@@ -105,3 +105,9 @@ and select its installation manually.
 
 See the official [Team Salvato IP Guidelines](https://teamsalvato.com/ip-guidelines)
 for guidance on fan work.
+
+## License
+
+DokDoki Launcher is licensed under the [GNU General Public License v3.0](LICENSE).
+
+This license applies solely to the DokDoki Launcher source code.
