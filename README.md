@@ -92,6 +92,14 @@ Current intended release targets:
 - **Windows x64**
 - **Linux x86_64**, distributed as an AppImage
 
+## Screenshots
+
+### Main Menu
+![DDLC Launcher Main Menu](assets/mainmenu.png)
+
+### Online Mod Library
+![Online Mod Library](assets/onlinemodlib.png)
+
 ## Disclaimer
 
 DokDoki Launcher is an unofficial, fan-made project. It is not affiliated with,
