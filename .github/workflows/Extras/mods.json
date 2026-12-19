@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "mods": [
+    {
+      "id": "salvation-remake",
+      "name": "Salvation Remake",
+      "author": "12gizguy6",
+      "description": "A Sayori-focused DDLC mod about getting a second chance to prevent the events of the original story.",
+      "page_url": "https://dokimods.me/mods/salvation-remake/",
+      "page_source": "DokiMods",
+      "download": {
+        "source": "MediaFire",
+        "method": "mediafire",
+        "page_url": "https://www.mediafire.com/file/qpjxz4xx92q6djj/DokiDokiSalvRemakeFINALDDMC-ReleaseDDMC1.2-Renpy7Mod.zip/file",
+        "file_name": "DokiDokiSalvRemakeFINALDDMC-ReleaseDDMC1.2-Renpy7Mod.zip",
+        "sha256": "2c765405cd95342eb23ef96be862c68f00c4d98cd86e9575a4565e3be3d73be1"
+      }
+    },
+    {
+      "id": "digital-club",
+      "name": "Digital Club",
+      "author": "Ayzzmt",
+      "description": "Digital Club, a DDLC mod created by Ayzzmt.",
+      "page_url": "https://dokimods.me/mods/digital-club",
+      "page_source": "DokiMods",
+      "download": {
+        "source": "MediaFire",
+        "method": "mediafire",
+        "page_url": "https://www.mediafire.com/file/vpa0rh10j2zusfn/DokiDokiDigitalClub-1.0EN.7z/file",
+        "file_name": "DokiDokiDigitalClub-1.0EN.7z",
+        "sha256": "e562e5848f9ede1bc158a1d7c5a7c8b6fc4342839482861a4143ba4b963747f1"
+      }
+    },
+    {
+      "id": "the-outside-remastered",
+      "name": "The Outside: Remastered",
+      "author": "Twilight",
+      "description": "An adventure/drama DDLC mod by Twilight, currently in development.",
+      "page_url": "https://dokimods.me/mods/the-outside-remastered",
+      "page_source": "DokiMods",
+      "download": {
+        "source": "Google Drive",
+        "method": "google_drive",
+        "page_url": "https://drive.google.com/file/d/1s-Eod6K0nuaS8iEUXl0wkiVwvHnCx7rv/view",
+        "file_name": "TheOutsideDDLC-1.0.zip",
+        "sha256": "c5164c7a0138f91bb11cfc969fa7375874106110404d7ad543c1e08132ceb5c7"
+      }
+    },
+    {
+      "id": "a-slice-of-life",
+      "name": "A Slice of Life",
+      "author": "kmsrocks1 and ogsnakebone",
+      "description": "A short romance/comedy DDLC mod about getting another chance to save the club members.",
+      "page_url": "https://dokimods.me/mods/a-slice-of-life/",
+      "page_source": "DokiMods",
+      "download": {
+        "source": "MEGA",
+        "method": "mega",
+        "page_url": "https://mega.nz/file/HLhFXLZB#f9um-b32gXWaYoX0tVgbmb_ENngDMUtu-lmWQWb4bO4",
+        "file_name": "DokiDokiSliceofLife-1.0.0-Mod.zip",
+        "sha256": "e6b4fcfc65ebf2a92c308d871f7ce375011b9bfeab32e19944dd4de0f968d4c6"
+      }
+    },
+    {
+      "id": "monika-after-story",
+      "name": "Monika After Story",
+      "author": "Monika After Story Team",
+      "version": "0.12.19",
+      "description": "A DDLC mod that continues Monika's story after the events of the original game.",
+      "page_url": "https://www.monikaafterstory.com/",
+      "page_source": "Monika After Story",
+      "download": {
+        "source": "GitHub",
+        "method": "direct",
+        "page_url": "https://github.com/Monika-After-Story/MonikaModDev/releases/tag/v0.12.19",
+        "direct_url": "https://github.com/Monika-After-Story/MonikaModDev/releases/download/v0.12.19/Monika_After_Story-0.12.19-Mod.zip",
+        "file_name": "Monika_After_Story-0.12.19-Mod.zip",
+        "sha256": "58a96c1649b8824169c65885b30db5ddac88104a8f018e76f8ace25e5ee6af62"
+      }
+    },
+    {
+      "id": "blue-skies",
+      "name": "Doki Doki Blue Skies",
+      "author": "Blue Dissonance Development",
+      "version": "1.0.6",
+      "description": "A choice-driven DDLC mod with routes for Sayori, Yuri, and Natsuki.",
+      "page_url": "https://blueskiesmod.club/",
+      "page_source": "Blue Skies",
+      "download": {
+        "source": "Google Drive",
+        "method": "google_drive",
+        "page_url": "https://drive.google.com/file/d/1p47OBzNvJzpTeq5NflQAG-k9jxoYJXyA/view?usp=sharing",
+        "file_name": "DokiDokiBlueSkies1.0.6.zip",
+        "sha256": "4dce965184ff8b0d5be543d66a4805b4fb5a7c86d9b8988da3975137af5e4334"
+      }
+    },
+    {
+      "id": "salvation",
+      "name": "Doki Doki Salvation",
+      "author": "12Gizguy6",
+      "version": "1.1",
+      "description": "A Sayori-focused DDLC mod about preventing the tragedy at the end of Act 1 and dealing with what follows.",
+      "page_url": "https://dokimods.me/mods/salvation",
+      "page_source": "DokiMods",
+      "download": {
+        "source": "MEGA",
+        "method": "mega",
+        "page_url": "https://mega.nz/file/bCwESCaA#emn70pPnGeFWE_djaP0lTkPg2AYXRiaa7VOLMcsBnhc",
+        "file_name": "Doki Doki Salvation 1.1.zip",
+        "sha256": "a7ab97421b8f3ed9caeb4058f15655346dbebcccaedff6082e8b9b847faeb78e"
+      }
+    }
+  ]
+}
