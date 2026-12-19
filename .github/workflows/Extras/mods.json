@@ -109,6 +109,22 @@
         "file_name": "Doki Doki Salvation 1.1.zip",
         "sha256": "a7ab97421b8f3ed9caeb4058f15655346dbebcccaedff6082e8b9b847faeb78e"
       }
+    },
+    {
+      "id": "DDLC-Sans",
+      "name": "Sans in DDLC: REVIVED",
+      "author": "GoodCelestePlayers",
+      "version": "1.0.1",
+      "description": "After the monsters finally got out of the underground, Papyrus got Sans to retake school again. Human high school! After becoming good pals with Sayori, she introduced him to the literature club? Will he make friends or...just be a complete asshole?",
+      "page_url": "https://dokimods.me/mods/sans-in-ddlc-revived",
+      "page_source": "DokiMods",
+      "download": {
+        "source": "Google Drive",
+        "method": "google_drive",
+        "page_url": "https://drive.google.com/file/d/15QijAGzlY_RSnA9Q4WYCAcMTIo4Ek39F/view",
+        "file_name": "SANS_DDLC_REVIVED-1.0.1-Renpy7Mod.zip",
+        "sha256": "56783a4560529440389b20aa1ed9d45ee77484a8de8a1e298e6eb5713e3172d2"
+      }
     }
   ]
 }
